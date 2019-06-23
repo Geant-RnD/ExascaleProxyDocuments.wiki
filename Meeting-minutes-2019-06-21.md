@@ -6,9 +6,9 @@ Jonathan: I have focus on Geant4 and will need to look at other project, and cir
 
 Yunsong: No update.  Should make progress next week.
 
-Philippe: The Brazilian candidate will be interviewed on June 27th.   If not successful we should consider … 
+Philippe: The Brazilian candidate will be interviewed on June 27th.   If not successful we should consider tweaking the offer to increase the pool of candidate.  For example we could offer the candidate that the location is negotiable and that she could negotiate to be based, at least at first, at LBL or FNAL.  This could extent the pool of candidate to those already at LBL or FNAL and that are hesitating about the relocation. 
 
-Philippe: FNAL investing GV effort into Geant Exascale Pilot.
+Philippe: FNAL investing GV effort into Geant Exascale Pilot.  Enrique from CIC-IPN (Computing Research Center - National Polythecnic Institute) in Mexico will join the effort this summer likely focusing on port Materials and Particle to CUDA.
 
 Philippe: Next meeting in 3 weeks if needed.
 
