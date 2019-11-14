@@ -2,6 +2,12 @@ Welcome to the ExascaleProxyDocuments wiki!
 
 ## Meeting minutes for the Geant Exascale Project.
 
+* [[Meeting-minutes-2019-11-01]]
+
+* [[Meeting-minutes-2019-10-15]]
+
+* [[Meeting-minutes-2019-10-04]]
+
 * [[Meeting-minutes-2019-09-20]]
 
 * [[Meeting-minutes-2019-08-23]]
